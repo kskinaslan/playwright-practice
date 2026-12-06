@@ -38,4 +38,5 @@ console.log(arrowObj("Aslan","31"))
 // undefined parameter usage.. as default
 let undefinedFuncPar = (a : number = 0, b : number = 1) => (a + b);
 console.log(undefinedFuncPar(6))
+// Code is committed .. 1
 
